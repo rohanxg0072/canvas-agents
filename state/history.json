@@ -74062,5 +74062,85 @@
     "timestamp": "2026-12-05T07:19:50.373333Z",
     "x": 98,
     "y": 68
+  },
+  {
+    "agent": 1,
+    "canvas_hash": "f14ac662d9860399",
+    "previous_rgb": null,
+    "rgb": [
+      107,
+      241,
+      150
+    ],
+    "run": "20261205T081905Z",
+    "source": "fallback: model copied the placeholder decision",
+    "step": 4626,
+    "timestamp": "2026-12-05T08:20:31.614193Z",
+    "x": 128,
+    "y": 134
+  },
+  {
+    "agent": 2,
+    "canvas_hash": "4ed69d654cc75d1e",
+    "previous_rgb": null,
+    "rgb": [
+      93,
+      66,
+      126
+    ],
+    "run": "20261205T081905Z",
+    "source": "fallback: model copied the placeholder decision",
+    "step": 4627,
+    "timestamp": "2026-12-05T08:21:57.060549Z",
+    "x": 76,
+    "y": 26
+  },
+  {
+    "agent": 3,
+    "canvas_hash": "bf6222f60fe3abd8",
+    "previous_rgb": null,
+    "rgb": [
+      59,
+      67,
+      86
+    ],
+    "run": "20261205T081905Z",
+    "source": "model",
+    "step": 4628,
+    "timestamp": "2026-12-05T08:23:23.698656Z",
+    "x": 170,
+    "y": 132
+  },
+  {
+    "agent": 4,
+    "canvas_hash": "831b3effb95eab0b",
+    "previous_rgb": null,
+    "rgb": [
+      168,
+      21,
+      203
+    ],
+    "run": "20261205T081905Z",
+    "source": "fallback: model copied the placeholder decision",
+    "step": 4629,
+    "timestamp": "2026-12-05T08:24:49.594273Z",
+    "x": 126,
+    "y": 123
+  },
+  {
+    "agent": 5,
+    "canvas_hash": "26a2f1c81fc501cb",
+    "previous_rgb": null,
+    "rgb": [
+      125,
+      192,
+      27
+    ],
+    "run": "20261205T081905Z",
+    "source": "fallback: model copied the placeholder decision",
+    "step": 4630,
+    "timestamp": "2026-12-05T08:26:15.518712Z",
+    "x": 41,
+    "y": 190
   }
 ]
