@@ -92382,5 +92382,85 @@
     "timestamp": "2026-12-14T21:20:25.996821Z",
     "x": 148,
     "y": 39
+  },
+  {
+    "agent": 1,
+    "canvas_hash": "b63236e62718ae61",
+    "previous_rgb": null,
+    "rgb": [
+      194,
+      212,
+      219
+    ],
+    "run": "20261214T221932Z",
+    "source": "fallback: model selected an already painted pixel",
+    "step": 5771,
+    "timestamp": "2026-12-14T22:19:39.135402Z",
+    "x": 138,
+    "y": 226
+  },
+  {
+    "agent": 2,
+    "canvas_hash": "523086a6562bb6d9",
+    "previous_rgb": null,
+    "rgb": [
+      180,
+      115,
+      120
+    ],
+    "run": "20261214T221932Z",
+    "source": "fallback: model selected an already painted pixel",
+    "step": 5772,
+    "timestamp": "2026-12-14T22:19:45.996505Z",
+    "x": 139,
+    "y": 148
+  },
+  {
+    "agent": 3,
+    "canvas_hash": "c506e6a0844f5ae8",
+    "previous_rgb": null,
+    "rgb": [
+      75,
+      208,
+      40
+    ],
+    "run": "20261214T221932Z",
+    "source": "fallback: model copied the placeholder decision",
+    "step": 5773,
+    "timestamp": "2026-12-14T22:19:51.928631Z",
+    "x": 178,
+    "y": 115
+  },
+  {
+    "agent": 4,
+    "canvas_hash": "28d7b5546585bda2",
+    "previous_rgb": null,
+    "rgb": [
+      118,
+      92,
+      80
+    ],
+    "run": "20261214T221932Z",
+    "source": "fallback: model selected an already painted pixel",
+    "step": 5774,
+    "timestamp": "2026-12-14T22:19:58.286821Z",
+    "x": 18,
+    "y": 201
+  },
+  {
+    "agent": 5,
+    "canvas_hash": "3f0d85b65c0b9764",
+    "previous_rgb": null,
+    "rgb": [
+      188,
+      144,
+      234
+    ],
+    "run": "20261214T221932Z",
+    "source": "model",
+    "step": 5775,
+    "timestamp": "2026-12-14T22:20:05.192322Z",
+    "x": 108,
+    "y": 112
   }
 ]
