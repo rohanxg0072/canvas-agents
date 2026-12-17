@@ -87,6 +87,7 @@
 <rect x="101" y="178" width="1" height="1" fill="#6ba6e2"/>
 <rect x="101" y="194" width="1" height="1" fill="#08f955"/>
 <rect x="101" y="200" width="1" height="1" fill="#70a15b"/>
+<rect x="101" y="213" width="1" height="1" fill="#5f7707"/>
 <rect x="101" y="228" width="1" height="1" fill="#ddb6ee"/>
 <rect x="101" y="236" width="1" height="1" fill="#d502e9"/>
 <rect x="101" y="27" width="1" height="1" fill="#eeebcb"/>
@@ -199,11 +200,13 @@
 <rect x="105" y="199" width="1" height="1" fill="#8edca8"/>
 <rect x="105" y="209" width="1" height="1" fill="#b6aa94"/>
 <rect x="105" y="211" width="1" height="1" fill="#deee0f"/>
+<rect x="105" y="213" width="1" height="1" fill="#d17c78"/>
 <rect x="105" y="255" width="1" height="1" fill="#5a1236"/>
 <rect x="105" y="35" width="1" height="1" fill="#fa2f69"/>
 <rect x="105" y="36" width="1" height="1" fill="#34887e"/>
 <rect x="105" y="41" width="1" height="1" fill="#a38960"/>
 <rect x="105" y="8" width="1" height="1" fill="#52c6e8"/>
+<rect x="105" y="92" width="1" height="1" fill="#d17c78"/>
 <rect x="105" y="97" width="1" height="1" fill="#f5e71f"/>
 <rect x="106" y="106" width="1" height="1" fill="#f46f6f"/>
 <rect x="106" y="108" width="1" height="1" fill="#ba142a"/>
@@ -5488,6 +5491,7 @@
 <rect x="71" y="156" width="1" height="1" fill="#6e1da5"/>
 <rect x="71" y="175" width="1" height="1" fill="#89c6c6"/>
 <rect x="71" y="181" width="1" height="1" fill="#fa49ec"/>
+<rect x="71" y="198" width="1" height="1" fill="#7355a0"/>
 <rect x="71" y="216" width="1" height="1" fill="#241100"/>
 <rect x="71" y="225" width="1" height="1" fill="#611ade"/>
 <rect x="71" y="255" width="1" height="1" fill="#398868"/>
@@ -5972,6 +5976,7 @@
 <rect x="92" y="219" width="1" height="1" fill="#c359a9"/>
 <rect x="92" y="230" width="1" height="1" fill="#e5bf18"/>
 <rect x="92" y="233" width="1" height="1" fill="#b92a16"/>
+<rect x="92" y="235" width="1" height="1" fill="#61e72a"/>
 <rect x="92" y="237" width="1" height="1" fill="#d2afc1"/>
 <rect x="92" y="40" width="1" height="1" fill="#b48e86"/>
 <rect x="92" y="48" width="1" height="1" fill="#bf65fa"/>
