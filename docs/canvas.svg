@@ -1270,10 +1270,12 @@
 <rect x="136" y="251" width="1" height="1" fill="#83dae6"/>
 <rect x="136" y="39" width="1" height="1" fill="#c860f6"/>
 <rect x="136" y="46" width="1" height="1" fill="#e9d345"/>
+<rect x="136" y="50" width="1" height="1" fill="#dd7d3a"/>
 <rect x="136" y="77" width="1" height="1" fill="#424fa1"/>
 <rect x="137" y="0" width="1" height="1" fill="#ffffff"/>
 <rect x="137" y="10" width="1" height="1" fill="#8ef666"/>
 <rect x="137" y="103" width="1" height="1" fill="#cce54b"/>
+<rect x="137" y="124" width="1" height="1" fill="#aeccd8"/>
 <rect x="137" y="142" width="1" height="1" fill="#0128d7"/>
 <rect x="137" y="144" width="1" height="1" fill="#4f24df"/>
 <rect x="137" y="163" width="1" height="1" fill="#d156da"/>
@@ -4155,6 +4157,7 @@
 <rect x="220" y="144" width="1" height="1" fill="#060379"/>
 <rect x="220" y="153" width="1" height="1" fill="#af87bd"/>
 <rect x="220" y="179" width="1" height="1" fill="#4e58a6"/>
+<rect x="220" y="182" width="1" height="1" fill="#fb4b6f"/>
 <rect x="220" y="19" width="1" height="1" fill="#203879"/>
 <rect x="220" y="190" width="1" height="1" fill="#324da2"/>
 <rect x="220" y="207" width="1" height="1" fill="#1872e9"/>
@@ -5666,6 +5669,7 @@
 <rect x="39" y="50" width="1" height="1" fill="#48af36"/>
 <rect x="39" y="55" width="1" height="1" fill="#3e29d1"/>
 <rect x="39" y="70" width="1" height="1" fill="#84a699"/>
+<rect x="39" y="80" width="1" height="1" fill="#1c0dd4"/>
 <rect x="39" y="84" width="1" height="1" fill="#9f6108"/>
 <rect x="4" y="1" width="1" height="1" fill="#b578e6"/>
 <rect x="4" y="101" width="1" height="1" fill="#a3dd13"/>
@@ -6351,6 +6355,7 @@
 <rect x="62" y="218" width="1" height="1" fill="#c90cb7"/>
 <rect x="62" y="224" width="1" height="1" fill="#eebd8e"/>
 <rect x="62" y="238" width="1" height="1" fill="#35a27c"/>
+<rect x="62" y="245" width="1" height="1" fill="#e4e598"/>
 <rect x="62" y="31" width="1" height="1" fill="#a86169"/>
 <rect x="62" y="32" width="1" height="1" fill="#750e6b"/>
 <rect x="62" y="34" width="1" height="1" fill="#ccac2d"/>
